@@ -1,5 +1,14 @@
 # Quantum Gadgets
 
+![Quantum Gadgets animated banner](https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:1D4ED8,100:7C3AED&height=220&section=header&text=QUANTUM%20GADGETS&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=EXPLORE%20THE%20NEXT%20WAVE%20OF%20TECH&descAlignY=60&descSize=15&animation=fadeIn)
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=900&color=A5B4FC&center=true&vCenter=true&width=740&lines=Technology%2C+curated+for+curious+minds.;A+responsive+electronics+storefront.;Designed+with+Wix+Studio." alt="Quantum Gadgets typing animation" />
+
+</div>
+
+
 <div align="center">
 
 ### An electronics storefront concept designed with Wix Studio
