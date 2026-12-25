@@ -1,40 +1,50 @@
 # Quantum Gadgets
 
-A fully responsive electronics e-commerce website designed and deployed using Wix Studio.
+A responsive electronics storefront designed and deployed with **Wix Studio**. The project focuses on presenting product categories and creating a consistent shopping experience across desktop, tablet, and mobile screens.
+
+<div align="center">
+
+**[Visit Live Website](https://rehanroshan09.wixstudio.com/quantum-gadgets) · [View Repository](https://github.com/RehanShaik09/quantum-gadgets-website)**
+
+</div>
+
+---
 
 ## Overview
 
-Quantum Gadgets is an electronics-focused online store created to provide a modern shopping experience across desktop, tablet, and mobile devices.
+Quantum Gadgets is an electronics-focused online store concept. Its layout brings together product categories, navigation, and product showcase sections in a mobile-friendly storefront.
 
-## Features
+## Highlights
 
-* Fully Responsive Design
-* Product Categories
-* Modern User Interface
-* Mobile-Friendly Layout
-* Navigation Menu
-* E-commerce Store Structure
-* Product Showcase Sections
+- Responsive layouts for desktop, tablet, and mobile
+- Electronics product categories
+- Product showcase sections
+- Navigation menu
+- Modern, user-focused interface
+- E-commerce storefront structure
 
-## Technologies Used
+## Tools & approach
 
-* Wix Studio
-* Responsive Web Design
-* UI/UX Design Principles
+| Tool / concept | Role |
+| --- | --- |
+| Wix Studio | Website design and publishing |
+| Responsive web design | Adapting layouts across screen sizes |
+| UI/UX principles | Organizing navigation and product discovery |
 
-## Live Demo
+## What I learned
 
-https://rehanroshan09.wixstudio.com/quantum-gadgets
+- Designing responsive pages
+- Structuring an e-commerce storefront
+- Improving navigation and product presentation
+- Applying UI/UX principles
+- Publishing and managing a website with Wix Studio
 
-## What I Learned
+## Live project
 
-* Responsive Website Design
-* E-commerce Store Development
-* User Interface Design
-* User Experience Optimization
-* Website Deployment
-* Content Management
+Take a look: **[Quantum Gadgets](https://rehanroshan09.wixstudio.com/quantum-gadgets)**
 
-## Author
+---
 
-Rehan Shaik
+<div align="center">
+  <sub>Built by Rehan Shaik · Designed for a smoother shopping experience. ✨</sub>
+</div>
