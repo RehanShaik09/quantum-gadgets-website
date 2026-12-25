@@ -1,50 +1,68 @@
 # Quantum Gadgets
 
-A responsive electronics storefront designed and deployed with **Wix Studio**. The project focuses on presenting product categories and creating a consistent shopping experience across desktop, tablet, and mobile screens.
-
 <div align="center">
 
-**[Visit Live Website](https://rehanroshan09.wixstudio.com/quantum-gadgets) · [View Repository](https://github.com/RehanShaik09/quantum-gadgets-website)**
+### An electronics storefront concept designed with Wix Studio
+
+[![Live Website](https://img.shields.io/badge/Live_Website-Explore-8B5CF6?style=for-the-badge)](https://rehanroshan09.wixstudio.com/quantum-gadgets)
+[![Platform](https://img.shields.io/badge/Platform-Wix_Studio-0C6EFC?style=for-the-badge)](https://www.wix.com/studio)
 
 </div>
 
 ---
 
-## Overview
+## Project overview
 
-Quantum Gadgets is an electronics-focused online store concept. Its layout brings together product categories, navigation, and product showcase sections in a mobile-friendly storefront.
+**Quantum Gadgets** is an electronics-focused storefront created and published using Wix Studio. The project explores how a digital shop can present technology products through a clear page structure, organised product categories, and a consistent browsing experience.
 
-## Highlights
+The main focus was the customer-facing experience: helping visitors understand what the store offers, move between sections, and discover product collections without having to work through a confusing interface.
 
-- Responsive layouts for desktop, tablet, and mobile
-- Electronics product categories
-- Product showcase sections
-- Navigation menu
-- Modern, user-focused interface
-- E-commerce storefront structure
+Unlike a code-exported React or HTML project, this website was authored in Wix Studio. **This GitHub repository currently serves as the project overview and reference; it does not contain an exported copy of the Wix Studio site source.**
 
-## Tools & approach
+## Experience goals
 
-| Tool / concept | Role |
+- **Clear product discovery:** organise electronics into recognisable categories and showcase sections.
+- **Consistent navigation:** make it easy to move between the storefront's main areas.
+- **Responsive presentation:** adapt the layout for desktop, tablet, and mobile screens.
+- **Visual hierarchy:** use spacing, typography, and section structure to keep the shopping experience readable.
+- **Storefront identity:** give the electronics concept a consistent visual direction.
+
+## Design and build approach
+
+| Area | Approach |
 | --- | --- |
-| Wix Studio | Website design and publishing |
-| Responsive web design | Adapting layouts across screen sizes |
-| UI/UX principles | Organizing navigation and product discovery |
+| Website platform | Wix Studio |
+| Page composition | Sections arranged around product discovery |
+| Responsive design | Layout adaptation across desktop, tablet, and mobile |
+| Navigation | Structured movement between storefront sections |
+| UI/UX | Product presentation, readability, and browsing flow |
 
-## What I learned
+## What I practised
 
-- Designing responsive pages
-- Structuring an e-commerce storefront
-- Improving navigation and product presentation
-- Applying UI/UX principles
-- Publishing and managing a website with Wix Studio
+Working on Quantum Gadgets gave me experience with the visual and structural side of website building:
+
+1. Planning the structure of a storefront around the visitor's journey.
+2. Organising product categories and showcase content.
+3. Designing responsive page layouts.
+4. Building consistent navigation and page sections.
+5. Using Wix Studio to design, refine, and publish a complete website.
 
 ## Live project
 
-Take a look: **[Quantum Gadgets](https://rehanroshan09.wixstudio.com/quantum-gadgets)**
+<div align="center">
+
+### [Visit Quantum Gadgets →](https://rehanroshan09.wixstudio.com/quantum-gadgets)
+
+</div>
+
+## Repository note
+
+The live website is hosted through Wix Studio. The GitHub repository currently contains this documentation rather than the editable Wix project files. The site itself should be viewed through the live link above.
 
 ---
 
 <div align="center">
-  <sub>Built by Rehan Shaik · Designed for a smoother shopping experience. ✨</sub>
+
+Built by Rehan Shaik · Designed around better product discovery. ✨
+
 </div>
