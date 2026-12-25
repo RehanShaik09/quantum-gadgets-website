@@ -1,6 +1,6 @@
 # Quantum Gadgets
 
-![QUANTUM GADGETS animated banner](https://raw.githubusercontent.com/RehanShaik09/quantum-gadgets-website/main/assets/readme-banner.svg)
+![QUANTUM GADGETS animated banner](https://raw.githubusercontent.com/RehanShaik09/quantum-gadgets-website/main/assets/readme-banner.svg?v=20261226)
 
 <div align="center">
 
