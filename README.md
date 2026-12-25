@@ -1,6 +1,6 @@
 # Quantum Gadgets
 
-![Quantum Gadgets animated banner](https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:1D4ED8,100:7C3AED&height=220&section=header&text=QUANTUM%20GADGETS&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=EXPLORE%20THE%20NEXT%20WAVE%20OF%20TECH&descAlignY=60&descSize=15&animation=fadeIn)
+![QUANTUM GADGETS animated banner](https://raw.githubusercontent.com/RehanShaik09/quantum-gadgets-website/main/assets/readme-banner.svg)
 
 <div align="center">
 
